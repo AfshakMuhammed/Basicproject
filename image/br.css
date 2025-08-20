@@ -1,0 +1,15 @@
+.A1{
+    position: fixed;
+    width: 100%;
+}
+.A2{
+    padding-top: 8px;
+    padding-left: 16px;
+}
+.B1{
+    padding-top: 9px;
+    padding-left: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    text-align: center;
+}

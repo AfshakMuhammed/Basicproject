@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>W3.CSS template</title>
+   <link rel="stylesheet" href="./w3school.css">
+
+</head>
+
+<body>
+   <header class="A1">
+      <nav>
+         <div class="D1">
+            <button class="button">Home</button>
+            <button class="button2">Link 1</button>
+            <button class="button2">Link 2</button>
+            <button class="button2">Link 3</button>
+
+         </div>
+      </nav>
+      <div class="A3">
+         <h1 class="c1">START PAGE</h1>
+         <p class="c2">Template by w3.css</p>
+         <button class="A4">Get Started</button>
+      </div>
+   </header>
+   <main>
+      <section id="A5">
+         <div class="c03">
+            <div class="c3">
+               <div>
+                  <h2 id="A6" class="c4 A1">Lorem ipsum</h2>
+               </div>
+               <div>
+                  <h4 id="A7" class="c5 A1"><b>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo culpa aliquid tenetur. Numquam
+                        reprehenderit molestias hic est qui molestiae atque ut rerum alias, sed quos, suscipit quas,
+                        corrupti tempora debitis?
+                     </b></h4>
+               </div>
+               <div>
+               <p class="c6 A1">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Animi aliquam ullam aut quas
+                  ducimus numquam optio dolor doloremque dolorum? Error nesciunt dolorum ratione porro saepe inventore
+                  maxime blanditiis voluptates accusantium?Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                  Praesentium quidem accusamus excepturi nisi numquam laudantium est, molestias quos error aliquam,
+                  pariatur recusandae quo. Consequuntur possimus amet quibusdam repudiandae quae aliquid!</p>
+            </div>
+            </div>
+            <img src="./image/anchor_24dp_EA3323_FILL0_wght400_GRAD0_opsz24.png" alt="" class="img1">
+         </div>
+      </section>
+      <section id="A8">
+         <div class="c07">
+            <div class="c7">
+               <div>
+                  <h2 class="c4 A1">Lorem ipsum</h2>
+               </div>
+               <div>
+                  <h4 class="c5 A1"><b>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo culpa aliquid tenetur. Numquam
+                        reprehenderit molestias hic est qui molestiae atque ut rerum alias, sed quos, suscipit quas,
+                        corrupti tempora debitis?
+                     </b></h4>
+               </div>
+               <div>
+               <p class="c6 A1">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Animi aliquam ullam aut quas
+                  ducimus numquam optio dolor doloremque dolorum? Error nesciunt dolorum ratione porro saepe inventore
+                  maxime blanditiis voluptates accusantium?Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                  Praesentium quidem accusamus excepturi nisi numquam laudantium est, molestias quos error aliquam,
+                  pariatur recusandae quo. Consequuntur possimus amet quibusdam repudiandae quae aliquid!</p>
+            </div>
+            </div>
+            <img src="./image/mug-saucer-solid-full.svg" alt="" class="img1">
+         </div>
+      </section>
+      <article>Quote of the day:Live Life</article>
+   </main>
+   <footer>
+      <div class="c11">
+      <div id="iconsdiv">
+        <a href=""><img src="./image/square-facebook-brands-solid-full.svg" alt="" class="img" id="a1"></a>
+        <a href=""><img src="./image/instagram-brands-solid-full.svg" alt="" class="img" id="a2"></a>
+        <a href=""><img src="./image/pinterest-brands-solid-full.svg" alt="" class="img" id="a3"></a>
+        <a href=""><img src="./image/square-snapchat-brands-solid-full.svg" alt="" class="img" id="a4"></a>
+        <a href=""><img src="./image/twitter-brands-solid-full.svg" alt="" class="img" id="a5"></a>
+        <a href=""><img src="./image/linkedin-in-brands-solid-full.svg" alt="" class="img" id="a6"></a>
+    </div>
+    </div>
+   </footer>
